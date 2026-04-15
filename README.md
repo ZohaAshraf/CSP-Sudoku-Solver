@@ -1,4 +1,4 @@
-[README (2).md](https://github.com/user-attachments/files/26746309/README.2.md)
+
 # CSP-Sudoku-Solver
 
 A CSP-based Sudoku solver using **Backtracking Search**, **Forward Checking**, and **AC-3** constraint propagation.  
@@ -24,10 +24,10 @@ CSP-Sudoku-Solver/
 │
 ├── sudoku_csp.py        # Main solver (AC-3 + Backtracking + Forward Checking)
 ├── boards/
-│   ├── easy.txt
-│   ├── medium.txt
-│   ├── hard.txt
-│   └── veryhard.txt
+│   ├── board1.txt
+│   ├── board2.txt
+│   ├── board3.txt
+│   └── board5.txt
 ├── results/
 │   └── solutions.txt    # Output solutions for all four boards
 └── README.md
